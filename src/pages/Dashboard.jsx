@@ -15,9 +15,9 @@ function Dashboard() {
         <Topbar />
 
         <div className="p-6">
-        <AddTransactionModal />
+        
          <SummaryCards />
-         <TransactionTable />
+         
         </div>
 
       </div>
