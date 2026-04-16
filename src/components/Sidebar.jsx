@@ -3,11 +3,11 @@ import { Link } from "react-router-dom";
 function Sidebar() {
   return (
     <div className="w-64 h-screen bg-gray-900 text-white">
-      <h1 className="text-2xl font-bold p-5 border-b border-gray-700">
+      <h1 className="text-xl font-bold p-5 border-b border-gray-700">
         Expense Tracker
       </h1>
 
-      <ul className="p-4 space-y-10 text-xl"> {/* 👈 reduce gap also */}
+      <ul className="p-4 space-y-10 text-lg"> {/* 👈 reduce gap also */}
         
         <li>
           <Link
@@ -38,7 +38,7 @@ function Sidebar() {
 
         <li>
           <Link
-            to="/settings"
+            to="/"
             className="block hover:bg-gray-700 p-2 rounded cursor-pointer"
           >
             ⚙️ Settings

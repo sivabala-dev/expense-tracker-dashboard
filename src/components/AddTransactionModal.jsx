@@ -8,7 +8,7 @@ function AddTransactionModal() {
       {/* Button */}
       <button
         onClick={() => setOpen(true)}
-        className="bg-blue-600 text-white px-4 py-2 rounded-lg"
+        className="bg-blue-900 text-white px-4 py-2 rounded-lg"
       >
         + Add Transaction
       </button>
@@ -47,7 +47,7 @@ function AddTransactionModal() {
                 Cancel
               </button>
 
-              <button className="px-4 py-2 bg-green-600 text-white rounded">
+              <button className="px-4 py-2 bg-blue-900 text-white rounded">
                 Add
               </button>
             </div>
